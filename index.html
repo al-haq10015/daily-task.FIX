@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Goal Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="top-bar">
+    <h1 id="monthTitle">February</h1>
+    <select id="monthSelect"></select>
+  </div>
+
+  <!-- BOARD -->
+  <div class="board">
+
+    <!-- WEEKLY -->
+    <div class="column" data-type="weekly">
+      <div class="column-header">
+        <h2>🔥 Weekly Goals</h2>
+        <select class="filter">
+          <option>Current</option>
+        </select>
+      </div>
+
+      <div class="goal-list"></div>
+
+      <button class="add-btn">+ Halaman baru</button>
+    </div>
+
+    <!-- MONTHLY -->
+    <div class="column" data-type="monthly">
+      <div class="column-header">
+        <h2>🔥 Monthly Goals</h2>
+        <select class="filter">
+          <option>Current</option>
+        </select>
+      </div>
+
+      <div class="goal-list"></div>
+
+      <button class="add-btn">+ Halaman baru</button>
+    </div>
+
+    <!-- ANNUAL -->
+    <div class="column" data-type="annual">
+      <div class="column-header">
+        <h2>🔥 Annual Goals</h2>
+        <select class="filter">
+          <option>Current</option>
+        </select>
+      </div>
+
+      <div class="goal-list"></div>
+
+      <button class="add-btn">+ Halaman baru</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

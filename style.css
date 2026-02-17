@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #1e1ef2 #12121c );
+}
+
+.container {
+  padding: 30px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.board {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.column {
+  background: blue;
+  padding: 15px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.column h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.goal-card {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  transition: 0.2s;
+  border: 1px solid #eee;
+}
+
+.goal-card:hover {
+  background: #f0f0f0;
+}
+
+.goal-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.goal-card label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.goal-card small {
+  display: block;
+  margin-top: 5px;
+  color: #888;
+}
+
+.add-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #f3f3f3;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #e0e0e0;
+}
+
+.delete-btn {
+  margin-top: 6px;
+  background: none;
+  border: none;
+  color: red;
+  font-size: 12px;
+  cursor: pointer;
+}
